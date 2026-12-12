@@ -1,22 +1,22 @@
 {
  "repos": 29,
  "langs": {
-  "Python": 807526,
-  "Makefile": 8073,
+  "Python": 810582,
+  "Makefile": 8478,
   "JavaScript": 1652182,
   "CSS": 117597,
   "HTML": 215755,
   "Java": 930292,
   "Batchfile": 4521,
-  "C": 258619,
+  "C": 265935,
   "Assembly": 176133,
   "Dockerfile": 952,
   "Kotlin": 152719,
+  "Linker Script": 905,
   "Shell": 49258,
-  "Rust": 351988,
+  "Rust": 386947,
   "Jupyter Notebook": 15219,
   "Verilog": 81569,
-  "SystemVerilog": 2142,
-  "Linker Script": 331
+  "SystemVerilog": 2142
  }
 }
