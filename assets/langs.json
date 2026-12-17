@@ -1,7 +1,7 @@
 {
  "repos": 29,
  "langs": {
-  "Python": 811112,
+  "Python": 812866,
   "Makefile": 8478,
   "JavaScript": 1652182,
   "CSS": 117597,
@@ -14,7 +14,7 @@
   "Kotlin": 152719,
   "Linker Script": 905,
   "Shell": 49258,
-  "Rust": 435241,
+  "Rust": 435449,
   "Jupyter Notebook": 15219,
   "Verilog": 81569,
   "SystemVerilog": 2142
