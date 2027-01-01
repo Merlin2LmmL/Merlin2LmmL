@@ -1,11 +1,11 @@
 {
- "repos": 31,
+ "repos": 32,
  "langs": {
-  "Python": 1028656,
+  "Python": 1057516,
   "Makefile": 8478,
-  "JavaScript": 1804475,
+  "JavaScript": 1844747,
   "CSS": 144010,
-  "HTML": 227590,
+  "HTML": 291707,
   "Java": 930292,
   "Batchfile": 4521,
   "C": 265935,
